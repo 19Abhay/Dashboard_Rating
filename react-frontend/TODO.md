@@ -1,0 +1,22 @@
+# TODO List for React Frontend Project
+
+- [x] Create React app using create-react-app
+- [x] Install additional dependencies (react-router-dom, react-hook-form)
+- [x] Set up routing and basic app structure
+- [x] Create authentication components (Login, Signup)
+- [x] Implement form validation (Name, Address, Password, Email)
+- [x] Create mock data for users, stores, ratings
+- [x] Create dashboard components for Admin, Normal User, Store Owner
+- [x] Implement sortable tables for lists
+- [x] Implement CRUD operations for Admin (User and Store management) - Add, Delete, Filters
+- [x] Implement search and rating features for Normal User
+- [x] Implement rating view for Store Owner
+- [x] Update login to determine role from user data
+- [x] Add logout functionality
+- [x] Add CSS styling
+- [x] Test the application
+- [x] Integrate with backend APIs for authentication (login, signup, password update)
+- [x] Integrate AdminDashboard with backend APIs for stats, users, stores, ratings
+- [x] Integrate OwnerDashboard with backend APIs for stores and ratings
+- [x] Integrate UserDashboard with backend APIs for stores and ratings
+- [x] Update logout to remove token
